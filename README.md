@@ -8,7 +8,7 @@
 
 <img alt="Experiment" src=".github/readme/pill-experiment.svg" height="26"> <img alt="React" src=".github/readme/pill-react.svg" height="26"> <img alt="Canvas" src=".github/readme/pill-canvas.svg" height="26"> <img alt="Not finished" src=".github/readme/pill-not-finished.svg" height="26">
 
-> **This one is not finished.** The idea works on paper and the code for the lines is here, but the video export is not proven and the server does nothing yet. If you want photos that draw themselves today, use [Sketch2Motion](https://github.com/AnubhavChaturvedi-GitHub/Sketch2Motion).
+> **This one is not finished.** The code that finds the lines is here, but when you press Generate, the player stops with an error, and the server does nothing yet. If you want photos that draw themselves today, use [Sketch2Motion](https://github.com/AnubhavChaturvedi-GitHub/Sketch2Motion).
 
 ## The idea
 
@@ -32,7 +32,8 @@ npm start
 
 ## What is missing
 
-- **Generate** only waits two seconds. Nothing is made on the server.
+- **The player does not start.** After Generate the page shows an error, because `AdvancedVideoPlayer.jsx` uses `completeAnimation` before it exists (lines 207 and 547). This is the first thing to repair.
+- **Generate** itself only waits two seconds. Nothing is made on the server.
 - The order of the points is found by comparing all with all. A photo with much detail takes very long.
 - Your narration text goes to a speech service on the internet (StreamElements).
 - The page still loads the usage tracking (PostHog) of the app builder it was started with. Remove the script in `frontend/public/index.html` before you put it online.
