@@ -25,9 +25,9 @@ The part worth reading is `processEdgeDetection` in `frontend/src/components/Adv
 ## Look at it
 
 ```bash
-git clone https://github.com/AnubhavChaturvedi-GitHub/sketch-video-player.git && cd sketch-video-player/frontend
-npm install --legacy-peer-deps && npm install ajv@8 --legacy-peer-deps
-npm start
+git clone https://github.com/AnubhavChaturvedi-GitHub/sketch-video-player.git
+cd sketch-video-player/frontend && npm install --legacy-peer-deps
+npm install ajv@8 --legacy-peer-deps && npm start
 ```
 
 ## What is missing
